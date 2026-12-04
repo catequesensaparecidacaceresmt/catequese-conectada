@@ -4,7 +4,7 @@
   "display": "standalone",
   "name": "Catequese Conectada",
   "orientation": "any",
-  "scope": "/",
+  "scope": "/catequese-conectada/",
   "short_name": "Catequese Conectada",
   "start_url": "https://catequesensaparecidacaceresmt.github.io/catequese-conectada/",
   "theme_color": "#ffffff",
@@ -13,5 +13,19 @@
     "kids",
     "social"
   ],
-  "lang": "pt"
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "https://catequesensaparecidacaceresmt.github.io/catequese-conectada/84e31cac-2b4f-4d2a-a72e-6b6713026400-removebg-preview.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://catequesensaparecidacaceresmt.github.io/catequese-conectada/84e31cac-2b4f-4d2a-a72e-6b6713026400-removebg-preview.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
